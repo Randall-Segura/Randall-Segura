@@ -18,7 +18,7 @@ I am an advanced software engineering student focused on back-end development an
 - :nerd_face: Always `learning new things`.
 - Outside tech, 🏋️💪I like working out (going heavy and till failure), 🎮 playing videogames, 🎵 listening to music, and 🐶 taking my dogs for a walk.
   
-- 📫 Reach out to me at: <a href="yjime01@gmail.com@gmail.com">yjime01@gmail.com</a>
+- 📫 Reach out to me at: <a href="mailto:yjime01@gmail.com">yjime01@gmail.com</a>
 
 ## My Skills Include
 
@@ -65,12 +65,7 @@ I am an advanced software engineering student focused on back-end development an
   <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
 </a>
 
-## Check out my Social Media
 
-<a href= "https://www.instagram.com/r.segura__/?hl=es">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
-</a>
 
-- 📫 Reach out to me at: <a href="mailto:yjime01@gmail.com">yjime01@gmail.com</a>
 
  
