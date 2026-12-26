@@ -7,8 +7,10 @@
 
 I am an advanced software engineering student. I am expanding my knowledge in back-end development.
 
-- 🌱 I’m currently learning ...
-  - Backend Development with Python (Django) 
+- 🌱 I'm currently learning ...
+  - Backend Development with C# and ASP.NET Core (REST APIs)
+  - Embedded Systems with C and ESP32
+  - Data Structures and Algorithms in Python 
     
 - 👾 I’m looking forward to collaborate on open source projects.
 - :technologist: I love using Software as a solution for every `Problem`.
