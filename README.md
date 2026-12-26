@@ -1,18 +1,18 @@
-<h1 align="center"><b>Hi , I'm Randall Segura </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center"><b>Hi, I'm Randall Segura </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
 
 
 
 <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px">&nbsp;***About me***
 
-I am an advanced software engineering student. I am expanding my knowledge in back-end development.
+I am an advanced software engineering student focused on back-end development and embedded systems (IoT).
 
 - 🌱 I'm currently learning ...
   - Backend Development with C# and ASP.NET Core (REST APIs)
   - Embedded Systems with C and ESP32
   - Data Structures and Algorithms in Python 
     
-- 👾 I’m looking forward to collaborate on open source projects.
+- 👾 I'm looking forward to collaborating on open source projects.
 - :technologist: I love using Software as a solution for every `Problem`.
 - ✔ Ask me about anything, I am happy to help<br>
 - :nerd_face: Always `learning new things`.
