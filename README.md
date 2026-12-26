@@ -71,4 +71,6 @@ I am an advanced software engineering student focused on back-end development an
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
 </a>
 
+- 📫 Reach out to me at: <a href="mailto:yjime01@gmail.com">yjime01@gmail.com</a>
+
  
