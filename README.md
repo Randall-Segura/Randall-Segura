@@ -8,7 +8,7 @@
 I am an advanced software engineering student focused on back-end development and embedded systems (IoT).
 
 - 🌱 I'm currently learning ...
-  - Backend Development with C# and ASP.NET Core (REST APIs)
+  - Backend Development with C#, ASP.NET Core (REST APIs) and PostgreSQL
   - Embedded Systems with C and ESP32
   - Data Structures and Algorithms in Python 
     
